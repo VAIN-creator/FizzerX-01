@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "2.4.1",
+	"FriendlyName": "Global Search Pro",
+	"Description": "Real-time search tool for blueprints, functions, variables, events and more",
+	"Category": "Editor",
+	"CreatedBy": "SPanZeto",
+	"CreatedByURL": "https://spanzeto.dev",
+	"DocsURL": "https://spanzeto.dev/en/docs/global-search-pro/",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "GlobalSearchPro",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
+		}
+	]
+}

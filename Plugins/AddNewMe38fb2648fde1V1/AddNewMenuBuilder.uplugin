@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Add New Menu Builder",
+	"Description": "Make Unreal's Add New menu your own with asset shortcuts, custom categories, and drag-and-drop ordering.",
+	"Category": "Shared Orbit",
+	"CreatedBy": "Shared Orbit",
+	"CreatedByURL": "https://sharedorbit.github.io/Main/",
+	"DocsURL": "https://sharedorbit.github.io/AddNewMenuBuilderDoc/",
+	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/254873b3-a7b2-4813-9318-d42fc0512940",
+	"SupportURL": "https://discord.gg/Wnrcu5cvEH",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": false,
+	"Installed": true,
+	"SupportedTargetPlatforms": [
+		"Win64"
+	],
+	"Modules": [
+		{
+			"Name": "AddNewMenuBuilderEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
